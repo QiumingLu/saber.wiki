@@ -27,7 +27,7 @@ Saber是一个分布式服务框架，主要参考了Google的Chubby和Apache的
 * 基于Protobuf来完成消息的序列化和反序列化。
 
 ## 局限
-* 目前只实现永久节点的创建，没有实现临时节点的创建。
+* 目前只能创建永久节点，不能创建临时节点。
 
 ## 使用场景
 * 数据分布/订阅
@@ -37,7 +37,7 @@ Saber是一个分布式服务框架，主要参考了Google的Chubby和Apache的
 ## 性能
 
 ## 兼容性
-Saber支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
+Sabe只r支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
 * Linux 4.4.0，GCC 5.4.0 
 * macOS 10.12，Clang 3.6.0
 
@@ -56,17 +56,17 @@ Saber支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是�
 
 (3) Voyager编译安装(https://github.com/QiumingLu/voyager/blob/master/README.md) 
 * 进入third_party/voyager目录
-* 执行./build.sh。 
-* 进入./build/release目录，
+* 执行./build.sh
+* 进入./build/release目录
 * 执行sudo make install
 
 (4) Skywalker编译安装
 * 进入third_party/skwalker目录
-* 执行./build.sh。 
-* 进入./build/release目录，
+* 执行./build.sh
+* 进入./build/release目录
 * 执行sudo make install
 
 (5) Saber编译安装
-* 执行./build.sh。 
-* 进入./build/release目录，
+* 执行./build.sh
+* 进入./build/release目录
 * 执行sudo make install
