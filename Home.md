@@ -37,7 +37,7 @@ Saber是一个分布式服务框架，主要参考了Google的Chubby和Apache的
 ## 性能
 
 ## 兼容性
-Sabe只r支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
+Saber只支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
 * Linux 4.4.0，GCC 5.4.0 
 * macOS 10.12，Clang 3.6.0
 
