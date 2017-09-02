@@ -11,8 +11,8 @@ Saber是一个分布式服务框架，主要参考了Google的Chubby和Apache的
 <br/>1. **util**: 基础库模块，包括互斥量、条件变量、线程、时间处理等基础工具。
 <br/>2. **proto**: Saber的消息协议，在Google的Protobuf的基础上搭建。 
 <br/>3. **service**: 事件通知机制，对外开放事件通知接口。
-<br/>4. **client**: Saber的客户端实现。
-<br/>5. **server**:  Saber的服务端实现。
+<br/>4. **client**: Saber的客户端实现，对外提供节点的创建、删除、读写等接口。
+<br/>5. **server**:  Saber的服务端实现，对外提供服务的启动等接口。
 <br/>6. **main**: Saber的可执行程序实现。
 <br/>7. **test**: Saber的使用和测试示例。
 
