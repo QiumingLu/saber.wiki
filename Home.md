@@ -1,6 +1,6 @@
 # Saber -- 一个高性能、高可用的分布式服务框架
 ## 简介
-Saber是一个高性能、高可用的分布式服务框架，其功能功能类似于Google的Chubby和Apache的Zookeeper。
+Saber是一个分布式服务框架，主要参考了Google的Chubby和Apache的Zookeeper，在Voyager和Skywalker的基础上实现高效且可靠的分布式协调服务。
 <br/>
 <br/>[![Build Status](https://travis-ci.org/QiumingLu/saber.svg?branch=master)](https://travis-ci.org/QiumingLu/saber)
 <br/>
