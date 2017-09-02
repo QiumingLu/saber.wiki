@@ -1,4 +1,4 @@
-# Saber-- 一个高可用的分布式服务框架
+# Saber-- 一个高性能、高可用的分布式服务框架
 ## 简介
 Saber是一个高性能、高可用的分布式服务框架，其功能功能类似于Google的Chubby和Apache的Zookeeper。
 <br/>
@@ -17,7 +17,7 @@ Saber是一个高性能、高可用的分布式服务框架，其功能功能类
 <br/>7. **test**: Saber的使用和测试示例。
 
 ## 特性
-* 同时实现Client端和Server端。
+* 提供Client端和Server端。
 * 采用分桶策略来管理会话。
 * 只有Master节点才能处理读写请求。
 * 基于Voyager来完成网络传输功能。
