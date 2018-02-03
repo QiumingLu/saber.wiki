@@ -13,8 +13,9 @@ Saber是一个分布式服务框架，主要参考了Google的Chubby和Apache的
 <br/>3. **service**: Saber的事件通知机制，对外开放事件通知接口。
 <br/>4. **client**: Saber的客户端实现，对外提供数据节点的创建、删除、读写等接口。
 <br/>5. **server**:  Saber的服务端实现，对外提供服务的启动、集群的管理等接口。
-<br/>6. **main**: Saber的可执行程序实现，包括Client端和Server端。
-<br/>7. **test**: Saber的使用和测试示例。
+<br/>6. **public**: Saber的对外版本号接口。
+<br/>7. **main**: Saber的可执行程序实现，包括Client端和Server端。
+<br/>8. **test**: Saber的使用和测试示例。
 
 ## 特性
 * 同时提供Client端和Server端的实现。
@@ -53,8 +54,8 @@ Saber只支持Linux，FreeBSD等类Unix平台，不支持Windows平台。以下�
 ## 编译依赖
 * LevelDB   v1.3及以上版本
 * Protobuf  v3.0.0及以上版本
-* Voyager   v1.0.1及以上版本
-* Skywalker v1.0.1及以上版本
+* Voyager   v1.0.2及以上版本
+* Skywalker v1.0.2及以上版本
 
 ## 编译安装
 (1) LevelDB编译安装(https://github.com/google/leveldb/blob/master/README.md) 
